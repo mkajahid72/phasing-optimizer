@@ -1,0 +1,25 @@
+{
+  "name": "Illustrative Economic Zone (synthetic example)",
+  "note": "SYNTHETIC, ILLUSTRATIVE DATA ONLY. Every component, cost, benefit and jobs figure in this file is invented to demonstrate the tool; it does not describe any real zone, site or investment programme.",
+  "period_label": "year",
+  "money_unit": "USD million",
+  "horizon": 10,
+  "discount_rate": 0.1,
+  "benefit_tail_periods": 10,
+  "carry_over_unspent": false,
+  "budget": [35, 35, 40, 40, 40, 35, 30, 30, 25, 25],
+  "components": [
+    {"id": "trunk_road", "name": "Trunk road and main gate", "cost": 36, "duration": 2, "benefit_per_period": 0, "jobs": 0, "predecessors": []},
+    {"id": "substation", "name": "Power substation and grid link", "cost": 28, "duration": 2, "benefit_per_period": 0, "jobs": 0, "predecessors": []},
+    {"id": "water_cetp", "name": "Water supply and effluent plant", "cost": 24, "duration": 2, "benefit_per_period": 0, "jobs": 0, "predecessors": ["trunk_road"]},
+    {"id": "internal_roads_2", "name": "Internal roads, eastern block", "cost": 14, "duration": 1, "benefit_per_period": 0, "jobs": 0, "predecessors": ["trunk_road"]},
+    {"id": "plots_a", "name": "Industrial plots, zone A", "cost": 20, "duration": 1, "benefit_per_period": 9.0, "jobs": 4000, "predecessors": ["trunk_road", "substation"]},
+    {"id": "plots_b", "name": "Industrial plots, zone B", "cost": 26, "duration": 1, "benefit_per_period": 10.0, "jobs": 5000, "predecessors": ["trunk_road", "substation", "water_cetp"]},
+    {"id": "plots_c", "name": "Industrial plots, zone C", "cost": 30, "duration": 2, "benefit_per_period": 11.0, "jobs": 5500, "predecessors": ["internal_roads_2", "substation", "water_cetp"]},
+    {"id": "factory_buildings", "name": "Standard factory buildings", "cost": 34, "duration": 2, "benefit_per_period": 12.0, "jobs": 6000, "predecessors": ["plots_a"]},
+    {"id": "logistics_hub", "name": "Logistics hub and container yard", "cost": 28, "duration": 2, "benefit_per_period": 7.5, "jobs": 1500, "predecessors": ["trunk_road"]},
+    {"id": "worker_housing", "name": "Worker housing", "cost": 22, "duration": 2, "benefit_per_period": 3.2, "jobs": 300, "predecessors": ["substation", "water_cetp"]},
+    {"id": "service_centre", "name": "One-stop service centre", "cost": 6, "duration": 1, "benefit_per_period": 1.1, "jobs": 150, "predecessors": ["substation"]},
+    {"id": "rooftop_solar", "name": "Rooftop solar on factory buildings", "cost": 12, "duration": 1, "benefit_per_period": 2.4, "jobs": 60, "predecessors": ["factory_buildings"]}
+  ]
+}

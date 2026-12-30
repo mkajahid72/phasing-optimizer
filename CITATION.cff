@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "phasing-optimizer: investment sequencing optimizer for multi-phase development"
+type: software
+authors:
+  - name: "MKA Shahinoor Rahman Jahid"
+version: 0.1.0
+date-released: 2026-12-29
+license: MIT
+abstract: >-
+  A Python package and command-line tool that chooses when to deliver each
+  infrastructure package and land parcel of a multi-phase development so as
+  to maximise net present value under per-period capital budgets and
+  precedence constraints, using an exact branch-and-bound solver and a
+  greedy plus local-search heuristic.
+keywords:
+  - investment sequencing
+  - development phasing
+  - economic zones
+  - industrial parks
+  - infrastructure planning
